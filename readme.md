@@ -1,6 +1,6 @@
 # MyKisah APK Releases
 
-Arsip dan distribusi resmi aplikasi **MyKisah - ** untuk Android.
+Arsip dan distribusi resmi aplikasi **MyKisah** untuk Android.
 
 ## Download
 
