@@ -12,6 +12,7 @@ Sebelum instal, pastikan HP kamu mengizinkan **"Instal dari sumber tidak dikenal
 
 | Versi | Tanggal | Changelog |
 |-------|---------|-----------|
+| v1.1.0 | - | Update fitur history & ui |
 | v1.0.0 | - | Rilis perdana |
 
 ## Lisensi
